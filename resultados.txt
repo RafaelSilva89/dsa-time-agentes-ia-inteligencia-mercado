@@ -1,0 +1,56 @@
+=== RELATÓRIO DE INTELIGÊNCIA DE MERCADO ===
+
+
+Running:
+ - transfer_task_to_analista_financeiro(additional_information=Ticker: AAPL, expected_output=..., task_description=...)
+
+
+Running:
+ - transfer_task_to_pesquisador_web(additional_information=Apple Inc., notícias recentes, expected_output=..., task_description=...)
+
+## 1️⃣ Resumo das recomendações dos analistas (Apple – AAPL)
+
+| Período | **Strong Buy** | **Buy** | **Total “Buy”** | **Hold** | **Sell** | **Strong Sell** | **Total “Sell”** | **Consenso** |
+|---------|----------------|--------|----------------|----------|----------|----------------|------------------|--------------|
+| 0 meses (mais recente) | 6 | 18 | **24** | 14 | 3 | 3 | **6** | **Buy** |
+| -1 mês | 6 | 19 | **25** | 13 | 3 | 3 | **6** | **Buy** |
+| -2 meses | 6 | 19 | **25** | 14 | 3 | 2 | **5** | **Buy** |
+| -3 meses | 6 | 22 | **28** | 14 | 2 | 2 | **4** | **Buy** |
+
+**Fonte:** Dados de recomendações de analistas obtidos via *get_analyst_recommendations* para o ticker **AAPL**.
+
+### Interpretação
+- **Maioria das recomendações**: Em todos os períodos analisados, a soma de “Strong Buy” + “Buy” supera amplamente as recomendações de “Hold” e “Sell”.
+- **Consenso geral**: **Buy** (Compra) – a maioria dos analistas recomenda comprar a ação da Apple.
+- **Tendência**: O número de recomendações de compra tem se mantido alto ou até aumentado (de 24 para 28 nos últimos três meses), enquanto as recomendações de venda diminuíram (de 6 para 4).
+
+> **Conclusão:** O sentimento analítico sobre a ação **AAPL** está fortemente otimista, com consenso de compra em todos os períodos avaliados.
+
+---
+
+## 2️⃣ Notícias mais recentes sobre a Apple (Apple Inc.)
+
+| Data | Manchete | Resumo (2‑3 linhas) | Fonte |
+|------|----------|---------------------|-------|
+| **27/10/2026** | *What is going on with Apple stock on Tuesday?* | A ação da Apple (AAPL) voltou a ser foco dos investidores, que analisam a demanda inicial pelo iPhone 18 Pro, as expectativas para o próximo relatório de resultados e o posicionamento da empresa antes do trimestre de festas. O movimento das ações foi ligeiramente negativo apesar da alta do setor de tecnologia. | [Benzinga (MSN)](https://www.msn.com/en-us/money/general/what-is-going-on-with-apple-stock-on-tuesday/ar-AA2gbLMZ) |
+| **27/10/2026** | *Apple's First Foldable iPhone Runs Into Trouble Within Days Of Launch. Has Apple Inc Finally Fallen Off Its Pedestal After The iPhone 18 Launch?* | O primeiro iPhone dobrável da Apple, o iPhone Duo, começou a apresentar problemas de rachadura na tela já nos primeiros dias de venda, gerando críticas de consumidores e levantando dúvidas sobre a estratégia da empresa após o lançamento do iPhone 18 Pro. | [Inventiva](https://www.inventiva.co.in/trends/apples-first-foldable-iphone-runs-into-trouble-within-days-of-launch-has-apple-inc-finally-fallen-off-its-pedestal-after-the-iphone-18-launch/) |
+| **26/10/2026** | *Apple's Foldable iPhone Duo Draws Early Complaints of the Screen Cracking* | Usuários do recém‑lançado iPhone Duo relataram fissuras na tela dobrável poucas horas ou dias após o uso, indicando possíveis problemas de durabilidade do novo formato. A situação tem gerado preocupação entre analistas e consumidores. | [Bloomberg](https://www.bloomberg.com/news/articles/2026-10-26/apple-s-foldable-iphone-duo-draws-early-complaints-of-the-screen-cracking) |
+
+**Fonte geral:** Busca realizada com *duckduckgo_news* em 27 / 10 / 2026.
+
+---
+
+## 📊 Visão geral combinada
+
+- **Sentimento dos analistas:** Consenso de **Compra** (Buy) para a ação AAPL, indicando expectativa de desempenho positivo no médio‑longo prazo.
+- **Eventos recentes que podem influenciar o preço:**  
+  - **Volatilidade da ação** relacionada à demanda do iPhone 18 Pro e expectativas de resultados trimestrais (manchete do Benzinga).  
+  - **Problemas de qualidade** do novo iPhone Duo dobrável, que podem gerar pressão negativa nas ações se as falhas persistirem (manchetes da Inventiva e Bloomberg).
+
+**Recomendação de acompanhamento:**  
+- Monitorar a evolução das reclamações sobre o iPhone Duo nas próximas semanas, pois uma resposta rápida da Apple (reparos, recall ou melhorias) pode mitigar o impacto negativo.  
+- Acompanhar o relatório de resultados trimestrais da Apple (previsto para início de novembro), pois pode reforçar ou mudar o otimismo dos analistas.  
+
+--- 
+
+*Todas as informações foram extraídas das fontes citadas acima e apresentadas em Português do Brasil, conforme solicitado.*

@@ -1,0 +1,56 @@
+# Estudo de Caso 1 - Deploy de Time de Agentes de IA Para Análise de Inteligência de Mercado
+
+# Abra o terminal ou prompt de comando, navegue até a pasta com os arquivos e execute o comando abaixo para criar um ambiente virtual:
+
+conda create --name aiagentenv python=3.12
+
+# Ative o ambiente:
+
+conda activate aiagentenv (ou: source activate aiagentenv)
+
+# Instale o pip e as dependências:
+
+pip install -r requirements.txt 
+
+# Execute:
+
+python dsa_ec1_v1.py
+python dsa_ec1_v2.py
+
+# Execute a web app (Streamlit) para testar o time de agentes pelo navegador:
+
+streamlit run dsa_ec1_v3.py
+
+# Use os comandos abaixo para desativar o ambiente virtual e remover o ambiente (opcional):
+
+conda deactivate
+conda remove --name aiagentenv --all
+
+# Explicação sobre o Framework
+
+O phi é o nome antigo do Agno, um framework Python para desenvolvimento de agentes de Inteligência Artificial.
+
+Ou seja, o código que você encontrou utiliza a versão antiga do framework, chamada Phidata (Phi).
+
+O projeto passou por uma mudança de nome:
+- Phidata (Phi): nome anterior do framework.
+- Agno: nome atual do framework.
+Por isso, você encontra exemplos de código utilizando from phi... em tutoriais mais antigos e from agno... na documentação atual.
+
+1. Entendendo seu código
+Seu exemplo utiliza quatro componentes:
+Importação	Finalidade
+phi.agent.Agent	Criação do agente de IA.
+phi.model.groq.Groq	Integração com modelos da Groq.
+phi.tools.duckduckgo.DuckDuckGo	Pesquisa na internet.
+phi.tools.yfinance.YFinanceTools	Consulta de informações financeiras.
+
+2. Como fica no Agno atual?
+A estrutura de importação foi atualizada:
+
+from agno.agent import Agent
+from agno.models.groq import Groq
+from agno.tools.duckduckgo import DuckDuckGoTools
+from agno.tools.yfinance import YFinanceTools
+
+Observe que alguns nomes de classes também mudaram, como DuckDuckGo para DuckDuckGoTools.

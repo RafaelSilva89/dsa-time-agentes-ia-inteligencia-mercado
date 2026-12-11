@@ -1,0 +1,9 @@
+# Chave do Groq: nunca vai para o GitHub
+.env
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Rascunho do post do LinkedIn
+post-linkedin.txt
