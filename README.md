@@ -128,7 +128,24 @@ streamlit run dsa_ec1_v3.py     # v3: abre a web app no navegador (localhost:850
 | **Modelo do Groq** | O Groq aposenta modelos de tempos em tempos | Os três agentes usam `openai/gpt-oss-120b` |
 | **Busca no DuckDuckGo** | O phidata importa o pacote antigo `duckduckgo_search`, que foi substituído pelo `ddgs` | O arquivo local [`duckduckgo_search.py`](duckduckgo_search.py) "traduz" as chamadas antigas para o `ddgs` e devolve lista vazia quando não há resultados |
 | **Yahoo Finance** | Versões antigas do `yfinance` são bloqueadas pelo Yahoo | `yfinance 1.7.0` no [`requirements.txt`](requirements.txt) |
-| **phidata × Agno** | O phidata (`from phi...`) é o nome antigo do framework **Agno** (`from agno...`) | O projeto segue no phidata, como na aula; o [`LEIAME.txt`](LEIAME.txt) mostra os imports equivalentes no Agno |
+| **phidata × Agno** | O phidata (`from phi...`) é o nome antigo do framework **Agno** (`from agno...`) | O projeto segue no phidata, como na aula; veja [Sobre o framework: phidata → Agno](#sobre-o-framework-phidata--agno) |
+
+### Sobre o framework: phidata → Agno
+
+O projeto passou por uma mudança de nome:
+- **Phidata (Phi):** nome anterior do framework.
+- **Agno:** nome atual do framework.
+
+Por isso, você encontra exemplos de código utilizando `from phi...` em tutoriais mais antigos e `from agno...` na documentação atual. Este projeto usa o phidata, como na aula. No Agno, os imports ficam assim:
+
+| phidata (este projeto) | Agno (atual) |
+|---|---|
+| `from phi.agent import Agent` | `from agno.agent import Agent` |
+| `from phi.model.groq import Groq` | `from agno.models.groq import Groq` |
+| `from phi.tools.duckduckgo import DuckDuckGo` | `from agno.tools.duckduckgo import DuckDuckGoTools` |
+| `from phi.tools.yfinance import YFinanceTools` | `from agno.tools.yfinance import YFinanceTools` |
+
+Observe que alguns nomes de classes também mudaram, como `DuckDuckGo` para `DuckDuckGoTools`.
 
 ---
 
@@ -161,7 +178,7 @@ streamlit run dsa_ec1_v3.py     # v3: abre a web app no navegador (localhost:850
 | **Fundamentos** | Indicadores da empresa, como lucro, receita e valor de mercado. |
 | **Groq** | Serviço que hospeda LLMs e responde muito rápido. |
 | **LLM** | Modelo de linguagem: o "cérebro" que escreve as respostas dos agentes. |
-| **phidata (Agno)** | Biblioteca Python usada para montar os agentes e o time. |
+| **phidata (Agno)** | Biblioteca Python usada para montar os agentes e o time; Agno é o nome atual do phidata. |
 | **Recomendações de analistas** | Contagem de "compra", "manter" e "venda" dadas por analistas de mercado para uma ação. |
 | **Streamlit** | Biblioteca que transforma um script Python numa página web. |
 | **RunResponse** | O "pacote" de resposta do phidata: o texto e os detalhes da execução. |
